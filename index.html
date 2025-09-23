@@ -14,18 +14,18 @@
 </head>
 
 <body>
-    <div class="container mt-5">
-        <div class="card" style="width: 80rem;">
+    <div class="container-sm mt-5 fw-semibold">
+        <div class="card">
             <div class="card-header">
                 <h2>
-                    Formulario de Registro
+                    Payment form example
                 </h2>
             </div>
             <div class="card-body">
                 <div class="alert alert-danger" role="alert">
-                    A simple danger alert—check it out!
+                    Some fields are missing
                 </div>
-                <form action="">
+                <form action="" class="">
                     <div class="row">
                         <div class="col-5">
                             <fieldset for="card" class="mb-2">Card #</fieldset>
@@ -79,38 +79,44 @@
                     </div>
                     <div class="row mt-3">
                         <div class="col">
-                            <label for="FirstName" class="mb-2">First Name</label>
-                            <div class="d-flex gap-3 bg-secondary p-2 rounded">
+                            <label for="FirstName" class="mb-3 d-flex">We accept:</label>
+                            <div class="d-inline-flex gap-3 bg-secondary p-2 rounded ">
                                 <div>
                                     <input type="radio" class="form-check-input" id="mastercard" name="payment">
-                                    <label for="mastercard"><i class="fa-brands fa-cc-mastercard" style="color: #f0f0f0"></i></label>
+                                    <label for="mastercard"><i class="fa-brands fa-cc-mastercard"
+                                            style="color: #f0f0f0"></i></label>
                                 </div>
                                 <div>
                                     <input type="radio" class="form-check-input" id="visa" name="payment">
-                                    <label for="visa"><i class="fa-brands fa-cc-visa" style="color: #f0f0f0"></i></label>
+                                    <label for="visa"><i class="fa-brands fa-cc-visa"
+                                            style="color: #f0f0f0"></i></label>
                                 </div>
                                 <div>
                                     <input type="radio" class="form-check-input" id="diners" name="payment">
-                                    <label for="diners"><i class="fa-brands fa-cc-diners-club" style="color: #f0f0f0;"></i></label>
+                                    <label for="diners"><i class="fa-brands fa-cc-diners-club"
+                                            style="color: #f0f0f0;"></i></label>
                                 </div>
                                 <div>
-                                    <input type="radio" class="form-check-input" id="gridCheck" name="payment">
-                                    <label for=""><i class="fab fa-cc-amex" style="color: #ffffff;"></i></label>
+                                    <input type="radio" class="form-check-input" id="amex" name="payment">
+                                    <label for="amex"><i class="fab fa-cc-amex" style="color: #ffffff;"></i></label>
                                 </div>
                             </div>
 
 
                         </div>
                         <div class="col">
-                            <label for="Last Name" class="mb-2">Last Name</label>
-                            <input type="text" class="form-control" placeholder="" aria-label="">
+                            <label for="Message" class="mb-2">Message</label>
+                            <textarea class="form-control" id="Message" rows="4"></textarea>
+                            <div id="passwordHelpBlock" class="form-text">
+                               Add any notes here.
+                            </div>
                         </div>
                     </div>
                 </form>
             </div>
             <div class="card-footer border text-end">
-                <button type="button" class="btn btn-primary">Submit</button>
-
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary">Send</button>
             </div>
         </div>
     </div>
